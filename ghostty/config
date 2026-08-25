@@ -22,6 +22,10 @@ keybind = shift+enter=text:\x1b\r
 
 # macOS Option key as Alt
 macos-option-as-alt = true
+
+# New windows start from home; new tabs inherit the current directory
+window-inherit-working-directory = false
+tab-inherit-working-directory = true
 keybind = alt+up=esc:[1;3A
 keybind = alt+down=esc:[1;3B
 keybind = alt+left=esc:[1;3D
